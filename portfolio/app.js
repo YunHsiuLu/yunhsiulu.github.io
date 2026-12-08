@@ -39,3 +39,5 @@ filters.forEach((button) => {
 });
 
 search.addEventListener('input', updateCatalog);
+
+updateCatalog();
